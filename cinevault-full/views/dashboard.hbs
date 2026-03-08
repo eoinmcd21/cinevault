@@ -1,0 +1,23 @@
+<div class="ui container" style="padding: 2rem 0 4rem;">
+  <h1 class="ui header">
+    <i class="th icon"></i>
+    <div class="content">Dashboard<div class="sub header">Browse all movie collections</div></div>
+  </h1>
+  <div class="ui divider"></div>
+  <div class="ui three stackable cards">
+    {{#each collections}}
+    <div class="card">
+      <div class="content">
+        <div class="header"><i class="{{icon}} icon" style="color:#e50914;"></i> {{title}}</div>
+        <div class="meta">{{count}} movies</div>
+        <div class="description">{{description}}</div>
+      </div>
+      <div class="extra content">
+        <a href="/collection/{{category}}" class="ui red fluid button">
+          <i class="folder open icon"></i> View Collection
+        </a>
+      </div>
+    </div>
+    {{/each}}
+  </div>
+</div>

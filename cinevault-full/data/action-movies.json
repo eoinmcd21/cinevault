@@ -1,0 +1,11 @@
+{
+  "category": "Action Movies",
+  "description": "High-octane thrills and explosive blockbusters",
+  "movies": [
+    { "title": "Die Hard", "year": 1988, "director": "John McTiernan", "rating": "R", "duration": "132 min", "starred": "Bruce Willis" },
+    { "title": "Mad Max: Fury Road", "year": 2015, "director": "George Miller", "rating": "R", "duration": "120 min", "starred": "Tom Hardy" },
+    { "title": "The Dark Knight", "year": 2008, "director": "Christopher Nolan", "rating": "PG-13", "duration": "152 min", "starred": "Christian Bale" },
+    { "title": "John Wick", "year": 2014, "director": "Chad Stahelski", "rating": "R", "duration": "101 min", "starred": "Keanu Reeves" },
+    { "title": "Mission: Impossible - Fallout", "year": 2018, "director": "Christopher McQuarrie", "rating": "PG-13", "duration": "147 min", "starred": "Tom Cruise" }
+  ]
+}

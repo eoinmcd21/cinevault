@@ -1,0 +1,23 @@
+<div class="ui container" style="padding: 2rem 0 4rem;">
+  <h1 class="ui header">
+    <i class="film icon"></i>
+    <div class="content">{{category}}<div class="sub header">{{description}}</div></div>
+  </h1>
+  <div class="ui divider"></div>
+  <table class="ui striped table">
+    <thead>
+      <tr>
+        <th>Title</th><th>Year</th><th>Director</th><th>Rating</th><th>Duration</th><th>Starring</th>
+      </tr>
+    </thead>
+    <tbody>
+      {{#each movies}}
+      <tr>
+        <td>{{title}}</td><td>{{year}}</td><td>{{director}}</td>
+        <td>{{rating}}</td><td>{{duration}}</td><td>{{starred}}</td>
+      </tr>
+      {{/each}}
+    </tbody>
+  </table>
+  <a class="ui button" href="/dashboard"><i class="arrow left icon"></i> Back to Dashboard</a>
+</div>

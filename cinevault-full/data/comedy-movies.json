@@ -1,0 +1,11 @@
+{
+  "category": "Comedy Movies",
+  "description": "Laugh-out-loud classics and modern comedies",
+  "movies": [
+    { "title": "The Grand Budapest Hotel", "year": 2014, "director": "Wes Anderson", "rating": "R", "duration": "99 min", "starred": "Ralph Fiennes" },
+    { "title": "Superbad", "year": 2007, "director": "Greg Mottola", "rating": "R", "duration": "113 min", "starred": "Jonah Hill" },
+    { "title": "Game Night", "year": 2018, "director": "John Francis Daley", "rating": "R", "duration": "100 min", "starred": "Jason Bateman" },
+    { "title": "Knives Out", "year": 2019, "director": "Rian Johnson", "rating": "PG-13", "duration": "130 min", "starred": "Daniel Craig" },
+    { "title": "The Nice Guys", "year": 2016, "director": "Shane Black", "rating": "R", "duration": "116 min", "starred": "Russell Crowe" }
+  ]
+}

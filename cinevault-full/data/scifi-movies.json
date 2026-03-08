@@ -1,0 +1,11 @@
+{
+  "category": "Sci-Fi Movies",
+  "description": "Mind-bending science fiction from across the galaxy",
+  "movies": [
+    { "title": "Interstellar", "year": 2014, "director": "Christopher Nolan", "rating": "PG-13", "duration": "169 min", "starred": "Matthew McConaughey" },
+    { "title": "The Matrix", "year": 1999, "director": "The Wachowskis", "rating": "R", "duration": "136 min", "starred": "Keanu Reeves" },
+    { "title": "Blade Runner 2049", "year": 2017, "director": "Denis Villeneuve", "rating": "R", "duration": "164 min", "starred": "Ryan Gosling" },
+    { "title": "Arrival", "year": 2016, "director": "Denis Villeneuve", "rating": "PG-13", "duration": "116 min", "starred": "Amy Adams" },
+    { "title": "Dune", "year": 2021, "director": "Denis Villeneuve", "rating": "PG-13", "duration": "155 min", "starred": "Timothee Chalamet" }
+  ]
+}

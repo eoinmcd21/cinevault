@@ -1,0 +1,15 @@
+{
+  "appName": "CineVault",
+  "version": "1.0",
+  "description": "A web app for browsing curated movie collections by genre.",
+  "madeIn": "Waterford",
+  "university": "SETU Waterford",
+  "module": "Web Application Development 1",
+  "totalCollections": 3,
+  "totalMovies": 15,
+  "author": {
+    "name": "Eoin MCD",
+    "email": "20117747@setu.ie",
+    "role": "Developer"
+  }
+}

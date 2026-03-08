@@ -1,0 +1,17 @@
+body {
+  background-color: #f4f4f4;
+}
+#navbar {
+  background-color: #1a1a2e !important;
+}
+.main-content {
+  padding-top: 5rem;
+}
+#footer {
+  background-color: #1a1a2e !important;
+  margin-top: 3rem;
+  padding: 2rem 0;
+}
+.ui.card .header i.icon {
+  margin-right: 0.5rem;
+}
